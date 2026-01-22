@@ -1,0 +1,80 @@
+// Cinema 4D fal.ai 3D Generator Plugin - Symbol Definitions
+// These IDs are used for dialog elements and preferences
+
+enum
+{
+    // Dialog IDs
+    DLG_FAL_GENERATOR = 10000,
+    
+    // Tab Group
+    TAB_MAIN = 10100,
+    TAB_TEXT_TO_3D = 10101,
+    TAB_IMAGE_TO_3D = 10102,
+    
+    // Text to 3D Tab Elements
+    GROUP_TEXT_INPUT = 10200,
+    STATIC_PROMPT_LABEL = 10201,
+    EDIT_PROMPT = 10202,
+    
+    // Image to 3D Tab Elements
+    GROUP_IMAGE_INPUT = 10300,
+    STATIC_IMAGE_LABEL = 10301,
+    EDIT_IMAGE_PATH = 10302,
+    BTN_BROWSE_IMAGE = 10303,
+    
+    // Generation Options Group
+    GROUP_OPTIONS = 10400,
+    STATIC_FACE_COUNT_LABEL = 10401,
+    SLIDER_FACE_COUNT = 10402,
+    EDIT_FACE_COUNT = 10403,
+    STATIC_GENERATE_TYPE_LABEL = 10404,
+    COMBO_GENERATE_TYPE = 10405,
+    CHK_ENABLE_PBR = 10406,
+    STATIC_POLYGON_TYPE_LABEL = 10407,
+    COMBO_POLYGON_TYPE = 10408,
+    
+    // API Settings Group
+    GROUP_API_SETTINGS = 10500,
+    STATIC_API_KEY_LABEL = 10501,
+    EDIT_API_KEY = 10502,
+    
+    // Action Buttons
+    GROUP_BUTTONS = 10600,
+    BTN_GENERATE = 10601,
+    BTN_CANCEL = 10602,
+    
+    // Status Area
+    GROUP_STATUS = 10700,
+    STATIC_STATUS_LABEL = 10701,
+    STATIC_STATUS_TEXT = 10702,
+    PROGRESS_BAR = 10703,
+    
+    // Additional Image Options (multi-view)
+    GROUP_MULTI_VIEW = 10800,
+    CHK_USE_MULTI_VIEW = 10801,
+    STATIC_BACK_IMAGE_LABEL = 10802,
+    EDIT_BACK_IMAGE_PATH = 10803,
+    BTN_BROWSE_BACK_IMAGE = 10804,
+    STATIC_LEFT_IMAGE_LABEL = 10805,
+    EDIT_LEFT_IMAGE_PATH = 10806,
+    BTN_BROWSE_LEFT_IMAGE = 10807,
+    STATIC_RIGHT_IMAGE_LABEL = 10808,
+    EDIT_RIGHT_IMAGE_PATH = 10809,
+    BTN_BROWSE_RIGHT_IMAGE = 10810,
+    
+    // Preferences IDs (for WorldPluginData)
+    PREF_API_KEY = 11000,
+    PREF_FACE_COUNT = 11001,
+    PREF_GENERATE_TYPE = 11002,
+    PREF_ENABLE_PBR = 11003,
+    PREF_POLYGON_TYPE = 11004,
+    
+    // Special Event Messages
+    MSG_UPDATE_STATUS = 12000,
+    MSG_GENERATION_COMPLETE = 12001,
+    MSG_GENERATION_ERROR = 12002,
+    MSG_UPDATE_PROGRESS = 12003,
+    
+    // End marker
+    _DUMMY_
+};

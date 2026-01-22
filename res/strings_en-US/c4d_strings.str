@@ -1,0 +1,43 @@
+// Cinema 4D fal.ai 3D Generator Plugin - English Strings
+
+STRINGTABLE
+{
+    // Dialog Title
+    DLG_FAL_GENERATOR "fal.ai 3D Generator";
+    
+    // Tab Names
+    TAB_TEXT_TO_3D "Text to 3D";
+    TAB_IMAGE_TO_3D "Image to 3D";
+    
+    // Text to 3D Labels
+    STATIC_PROMPT_LABEL "Prompt:";
+    
+    // Image to 3D Labels
+    STATIC_IMAGE_LABEL "Image:";
+    BTN_BROWSE_IMAGE "Browse...";
+    
+    // Generation Options
+    STATIC_FACE_COUNT_LABEL "Face Count:";
+    STATIC_GENERATE_TYPE_LABEL "Generation Type:";
+    CHK_ENABLE_PBR "Enable PBR Materials";
+    STATIC_POLYGON_TYPE_LABEL "Polygon Type:";
+    
+    // API Settings
+    STATIC_API_KEY_LABEL "API Key:";
+    
+    // Buttons
+    BTN_GENERATE "Generate";
+    BTN_CANCEL "Cancel";
+    
+    // Status
+    STATIC_STATUS_LABEL "Status:";
+    
+    // Multi-view Options
+    CHK_USE_MULTI_VIEW "Use Multi-View Images";
+    STATIC_BACK_IMAGE_LABEL "Back View:";
+    BTN_BROWSE_BACK_IMAGE "Browse...";
+    STATIC_LEFT_IMAGE_LABEL "Left View:";
+    BTN_BROWSE_LEFT_IMAGE "Browse...";
+    STATIC_RIGHT_IMAGE_LABEL "Right View:";
+    BTN_BROWSE_RIGHT_IMAGE "Browse...";
+}
